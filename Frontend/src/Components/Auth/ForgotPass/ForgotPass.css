@@ -1,0 +1,22 @@
+.forgot-back-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin: 2px auto 0;
+  color: var(--auth-accent-hover);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.forgot-back-link:hover {
+  color: var(--auth-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.forgot-back-link:focus-visible {
+  outline: 3px solid rgba(var(--auth-accent-rgb), 0.32);
+  outline-offset: 3px;
+}

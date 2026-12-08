@@ -1,0 +1,320 @@
+.admin-account-access {
+  display: grid;
+  gap: 20px;
+  color: #20183b;
+}
+
+.admin-account-access-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.admin-account-access-eyebrow,
+.admin-account-access-count {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #7138ed;
+  font-size: 0.78rem;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+}
+
+.admin-account-access-heading h1 {
+  margin: 8px 0;
+  font-size: clamp(1.7rem, 3vw, 2.25rem);
+}
+
+.admin-account-access-heading p {
+  margin: 0;
+  color: #6a6479;
+}
+
+.admin-account-access-count {
+  padding: 10px 14px;
+  border: 1px solid #e8e1f6;
+  border-radius: 12px;
+  background: #fff;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.admin-account-access-search-wrap {
+  position: relative;
+  max-width: 520px;
+}
+
+.admin-account-access-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 12px;
+  border: 1px solid #ded7ec;
+  border-radius: 10px;
+  background: #fff;
+  color: #716b80;
+}
+
+.admin-account-access-search:focus-within {
+  border-color: #7138ed;
+  box-shadow: 0 0 0 3px rgb(113 56 237 / 12%);
+}
+
+.admin-account-access-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.admin-account-access-search input {
+  width: 100%;
+  min-height: 44px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: inherit;
+}
+
+.admin-account-access-suggestions {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 6px);
+  right: 0;
+  left: 0;
+  overflow: hidden;
+  border: 1px solid #e8e1f6;
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: 0 14px 32px rgb(34 24 61 / 15%);
+}
+
+.admin-account-access-suggestion {
+  display: grid;
+  width: 100%;
+  gap: 3px;
+  padding: 10px 13px;
+  border: 0;
+  border-bottom: 1px solid #f0edf5;
+  background: #fff;
+  color: #29213d;
+  text-align: left;
+  cursor: pointer;
+}
+
+.admin-account-access-suggestion:last-child {
+  border-bottom: 0;
+}
+
+.admin-account-access-suggestion:hover,
+.admin-account-access-suggestion.is-active {
+  background: #f7f3ff;
+}
+
+.admin-account-access-suggestion strong {
+  font-size: 0.84rem;
+}
+
+.admin-account-access-suggestion span,
+.admin-account-access-suggestion small {
+  color: #716b80;
+  font-size: 0.74rem;
+}
+
+.admin-account-access-no-suggestions {
+  margin: 0;
+  padding: 12px;
+  color: #716b80;
+  font-size: 0.8rem;
+}
+
+.admin-account-access-table-wrap {
+  overflow-x: auto;
+  border: 1px solid #e8e1f6;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.admin-account-access-table {
+  width: 100%;
+  min-width: 980px;
+  border-collapse: collapse;
+}
+
+.admin-account-access-table th,
+.admin-account-access-table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #eeeaf5;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.admin-account-access-table th {
+  background: #faf8fd;
+  color: #615a70;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.admin-account-access-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.admin-account-access-table select,
+.admin-account-access-table button {
+  min-height: 38px;
+  padding: 7px 10px;
+  border: 1px solid #dcd5e9;
+  border-radius: 8px;
+  background: #fff;
+  color: #29213d;
+}
+
+.admin-account-access-table button {
+  min-width: 78px;
+  border-color: #7138ed;
+  background: #7138ed;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-account-access-table button:disabled {
+  border-color: #dcd5e9;
+  background: #f3f1f7;
+  color: #8b8598;
+  cursor: not-allowed;
+}
+
+.admin-account-access-protected {
+  display: block;
+  margin-top: 5px;
+  color: #716b80;
+  font-size: 0.72rem;
+}
+
+.admin-access-requests {
+  display: grid;
+  gap: 12px;
+  padding: 18px;
+  border: 1px solid #e8e1f6;
+  border-radius: 14px;
+  background: #fff;
+}
+
+.admin-access-requests h2 {
+  margin: 0 0 5px;
+  font-size: 1.1rem;
+}
+
+.admin-access-requests p {
+  margin: 0;
+  color: #6a6479;
+}
+
+.admin-access-request-list {
+  display: grid;
+  gap: 12px;
+}
+
+.admin-access-request {
+  display: grid;
+  grid-template-columns: minmax(150px, 1fr) minmax(240px, 2fr) auto;
+  align-items: center;
+  gap: 16px;
+  padding: 14px;
+  border: 1px solid #eeeaf5;
+  border-radius: 10px;
+}
+
+.admin-access-request > div:first-child {
+  display: grid;
+  gap: 4px;
+}
+
+.admin-access-request > div:first-child span {
+  color: #716b80;
+  font-size: 0.82rem;
+}
+
+.admin-access-request fieldset,
+.admin-account-team-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.admin-access-request legend {
+  margin-bottom: 6px;
+  color: #716b80;
+  font-size: 0.75rem;
+}
+
+.admin-access-request label,
+.admin-account-team-options label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.78rem;
+}
+
+.admin-access-request-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.admin-access-request-actions button {
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid #7138ed;
+  border-radius: 8px;
+  background: #7138ed;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-access-request-actions button.is-secondary {
+  border-color: #dcd5e9;
+  background: #fff;
+  color: #514968;
+}
+
+.admin-account-team-options {
+  min-width: 190px;
+}
+
+.admin-account-access-notice,
+.admin-account-access-error {
+  margin: 0;
+  color: #18764d;
+}
+
+.admin-account-access-notice.is-error,
+.admin-account-access-error {
+  color: #b4233b;
+}
+
+@media (max-width: 640px) {
+  .admin-account-access-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-account-access-count {
+    align-self: flex-start;
+  }
+
+  .admin-access-request {
+    grid-template-columns: 1fr;
+  }
+}

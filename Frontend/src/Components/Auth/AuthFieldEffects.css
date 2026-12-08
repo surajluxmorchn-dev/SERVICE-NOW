@@ -1,0 +1,77 @@
+@property --auth-field-border-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+.auth-page {
+  --auth-field-surface: #fdfcff;
+  --auth-field-glow: var(--auth-accent);
+  --auth-field-highlight: var(--auth-accent-light);
+  --auth-field-rgb: var(--auth-accent-rgb);
+}
+
+.role-signin-page {
+  --auth-field-surface: rgb(255 255 255 / 5%);
+  --auth-field-glow: var(--role-accent);
+  --auth-field-highlight: var(--role-accent-bright);
+  --auth-field-rgb: var(--role-rgb);
+}
+
+@keyframes auth-field-border-glow-run {
+  to { --auth-field-border-angle: 360deg; }
+}
+
+.auth-page .auth-input:focus,
+.auth-page .signup-employee-id:focus-within,
+.role-signin-page .signin-field > input:focus,
+.role-signin-page .signin-password-wrap > input:focus {
+  border-color: transparent;
+  background:
+    linear-gradient(var(--auth-field-surface), var(--auth-field-surface)) padding-box,
+    conic-gradient(
+      from var(--auth-field-border-angle),
+      rgba(var(--auth-field-rgb), 0.2) 0deg 245deg,
+      rgba(var(--auth-field-rgb), 0.48) 270deg,
+      var(--auth-field-highlight) 285deg,
+      rgba(var(--auth-field-rgb), 0.48) 300deg,
+      rgba(var(--auth-field-rgb), 0.2) 360deg
+    ) border-box;
+  animation: auth-field-border-glow-run 1.8s linear infinite;
+  box-shadow: 0 0 0 3px rgba(var(--auth-field-rgb), 0.13);
+}
+
+.auth-page .signup-employee-id:focus-within {
+  background:
+    linear-gradient(#fff, #fff) padding-box,
+    conic-gradient(
+      from var(--auth-field-border-angle),
+      rgba(var(--auth-field-rgb), 0.2) 0deg 245deg,
+      rgba(var(--auth-field-rgb), 0.48) 270deg,
+      var(--auth-field-highlight) 285deg,
+      rgba(var(--auth-field-rgb), 0.48) 300deg,
+      rgba(var(--auth-field-rgb), 0.2) 360deg
+    ) border-box;
+}
+
+.auth-page .auth-field.is-input-updating .auth-input:focus,
+.auth-page .signup-employee-id.is-input-updating,
+.role-signin-page .signin-field.is-input-updating input:focus {
+    animation-duration: 720ms;
+    animation-iteration-count: 1;
+    box-shadow:
+      0 0 0 3px rgba(var(--auth-field-rgb, var(--role-rgb)), 0.2),
+      0 0 18px rgba(var(--auth-field-rgb, var(--role-rgb)), 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .auth-page .auth-input:focus,
+  .auth-page .signup-employee-id:focus-within,
+    .auth-page .auth-field.is-input-updating .auth-input:focus,
+    .auth-page .signup-employee-id.is-input-updating,
+  .role-signin-page .signin-field > input:focus,
+    .role-signin-page .signin-password-wrap > input:focus,
+    .role-signin-page .signin-field.is-input-updating input:focus {
+    animation: none;
+  }
+}

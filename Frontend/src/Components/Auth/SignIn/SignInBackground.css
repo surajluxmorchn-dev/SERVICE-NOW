@@ -1,0 +1,218 @@
+@property --space-theme-color {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #25c18a;
+}
+
+.signin-background {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.signin-space-base,
+.signin-theme-wash,
+.signin-cosmic-depth,
+.signin-starfield,
+.signin-meteors {
+  position: absolute;
+  inset: 0;
+}
+
+.signin-space-base {
+  background:
+    radial-gradient(ellipse at 51% 42%, rgb(18 27 48 / 26%), transparent 68%),
+    linear-gradient(138deg, #050711 0%, #080c18 52%, #04060d 100%);
+}
+
+.signin-theme-wash {
+  opacity: 0;
+  transition: opacity 900ms ease;
+}
+
+.signin-wash-admin {
+  background:
+    radial-gradient(ellipse at 77% 20%, rgb(190 35 62 / 13%), transparent 48%),
+    radial-gradient(ellipse at 18% 83%, rgb(120 22 43 / 9%), transparent 52%);
+}
+
+.signin-wash-management {
+  background:
+    radial-gradient(ellipse at 77% 20%, rgb(52 105 220 / 14%), transparent 48%),
+    radial-gradient(ellipse at 18% 83%, rgb(32 57 149 / 10%), transparent 52%);
+}
+
+.signin-wash-employee {
+  background:
+    radial-gradient(ellipse at 77% 20%, rgb(24 152 108 / 13%), transparent 48%),
+    radial-gradient(ellipse at 18% 83%, rgb(18 103 77 / 9%), transparent 52%);
+}
+
+.role-signin-page.theme-admin .signin-wash-admin,
+.role-signin-page.theme-management .signin-wash-management,
+.role-signin-page.theme-employee .signin-wash-employee {
+  opacity: 1;
+}
+
+.signin-cosmic-depth {
+  background:
+    radial-gradient(ellipse at 10% 12%, rgb(225 233 255 / 3%), transparent 46%),
+    radial-gradient(ellipse at 91% 76%, rgb(180 195 230 / 3%), transparent 48%);
+}
+
+.signin-starfield {
+  overflow: hidden;
+  mix-blend-mode: screen;
+}
+
+.signin-star {
+  position: absolute;
+  top: var(--star-top);
+  left: var(--star-left);
+  width: var(--star-size);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #f7f8ff;
+  translate: 0 0;
+  box-shadow:
+    0 0 5px rgb(255 255 255 / 42%),
+    0 0 8px color-mix(in srgb, var(--space-theme-color) 42%, transparent);
+  opacity: var(--star-dim-opacity);
+  animation:
+    signin-star-twinkle var(--star-duration) ease-in-out infinite,
+    signin-star-drift var(--star-drift-duration) ease-in-out infinite alternate;
+  animation-delay: var(--star-delay), var(--star-drift-delay);
+}
+
+.signin-star:nth-child(7n) {
+  --star-flash-opacity: 0.96;
+  --star-flash-scale: 1.8;
+  box-shadow:
+    0 0 6px rgb(255 255 255 / 68%),
+    0 0 11px color-mix(in srgb, var(--space-theme-color) 62%, transparent);
+}
+
+.signin-meteors {
+  overflow: hidden;
+  mix-blend-mode: screen;
+}
+
+.signin-meteor {
+  position: absolute;
+  top: var(--meteor-top);
+  left: var(--meteor-left);
+  width: 0;
+  height: 0;
+  opacity: 0;
+  animation: signin-meteor-flight var(--meteor-duration) linear both;
+  will-change: transform, opacity;
+}
+
+.signin-meteor::before {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: var(--meteor-tail-length);
+  height: var(--meteor-tail-width);
+  border-radius: 50%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    color-mix(in srgb, var(--space-theme-color) 28%, transparent) 43%,
+    color-mix(in srgb, var(--space-theme-color) 82%, transparent) 82%,
+    rgb(255 255 255 / 94%)
+  );
+  box-shadow: 0 0 7px color-mix(in srgb, var(--space-theme-color) 52%, transparent);
+  content: "";
+  transform: rotate(var(--meteor-angle));
+  transform-origin: right center;
+}
+
+.signin-meteor-head {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: var(--meteor-head-size);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow:
+    0 0 3px 1px rgb(255 255 255 / 80%),
+    0 0 7px 1px color-mix(in srgb, var(--space-theme-color) 78%, transparent);
+  opacity: var(--meteor-opacity);
+}
+
+@keyframes signin-star-twinkle {
+  0%, 100% {
+    opacity: var(--star-dim-opacity);
+    transform: scale(0.84);
+  }
+  35% {
+    opacity: var(--star-opacity);
+    transform: scale(1.08);
+  }
+  40%, 42% {
+    opacity: var(--star-flash-opacity);
+    transform: scale(var(--star-flash-scale));
+  }
+  46% {
+    opacity: var(--star-opacity);
+    transform: scale(1.08);
+  }
+  52% {
+    opacity: var(--star-dim-opacity);
+    transform: scale(0.9);
+  }
+}
+
+@keyframes signin-star-drift {
+  to {
+    translate: var(--star-drift-x) var(--star-drift-y);
+  }
+}
+
+@keyframes signin-meteor-flight {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0);
+  }
+  9% {
+    opacity: var(--meteor-opacity);
+  }
+  72% {
+    opacity: var(--meteor-opacity);
+    transform: translate3d(
+      var(--meteor-travel-x-partial),
+      var(--meteor-travel-y-partial),
+      0
+    );
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--meteor-travel-x), var(--meteor-travel-y), 0);
+  }
+}
+
+@media (max-width: 720px) {
+  .signin-meteor {
+    transform-origin: top left;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .role-signin-page .signin-star,
+  .role-signin-page .signin-meteor {
+    animation: none !important;
+  }
+
+  .role-signin-page .signin-meteor {
+    display: none;
+  }
+
+  .role-signin-page .signin-star {
+    translate: 0 0;
+    opacity: var(--star-dim-opacity);
+  }
+}

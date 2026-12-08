@@ -1,0 +1,21 @@
+.knowledge-page-all-articles .knowledge-toolbar {
+  max-width: 900px;
+  align-items: flex-start;
+}
+
+.knowledge-page-all-articles .knowledge-results-count {
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ebe8f4;
+}
+
+@media (min-width: 1280px) {
+  .knowledge-page-all-articles .knowledge-article-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .knowledge-page-all-articles .knowledge-toolbar {
+    gap: 9px;
+  }
+}

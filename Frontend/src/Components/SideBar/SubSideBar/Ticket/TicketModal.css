@@ -1,0 +1,323 @@
+/* Modal Styles */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(15, 23, 42, 0.36);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  backdrop-filter: blur(2px);
+  padding: 16px;
+}
+
+.modal-content {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1.5px solid #94a3b8;
+  border-radius: 14px;
+  max-width: 480px;
+  width: 100%;
+  box-shadow: 0 24px 48px -12px rgba(15, 23, 42, 0.35);
+  overflow: visible;
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: modalFadeIn 0.2s ease-out;
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.modal-header {
+  padding: 18px 24px;
+  border-bottom: 1px solid #cbd5e1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.modal-header h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.close-modal-btn {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  color: #94a3b8;
+  cursor: pointer;
+  padding: 4px;
+  line-height: 1;
+}
+
+.close-modal-btn:hover {
+  color: #334155;
+}
+
+.modal-body {
+  padding: 20px 24px;
+}
+
+.modal-form-body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.modal-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+.modal-row:last-child {
+  border-bottom: none;
+}
+
+.modal-label {
+  color: #64748b;
+  font-weight: 500;
+}
+
+.modal-value {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.ticket-history {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.ticket-history h4 {
+  margin: 0 0 10px;
+  color: #0f172a;
+}
+
+.ticket-history ol {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding-left: 20px;
+}
+
+.ticket-history li {
+  display: grid;
+  gap: 3px;
+  font-size: 0.82rem;
+}
+
+.ticket-history li span,
+.ticket-history time {
+  color: #64748b;
+}
+
+.modal-field-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #64748b;
+  margin-bottom: 4px;
+}
+
+.modal-input {
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 13.5px;
+  border: 1.5px solid #94a3b8;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #1e293b;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.modal-input:focus {
+  background-color: #ffffff;
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.14);
+}
+
+.modal-footer {
+  padding: 14px 24px;
+  background-color: rgba(248, 250, 252, 0.85);
+  border-top: 1px solid #cbd5e1;
+  border-radius: 0 0 14px 14px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.modal-btn-secondary {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 16px;
+  font-size: 13.5px;
+  font-weight: 500;
+  border: 1.5px solid #94a3b8;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #334155;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.modal-btn-secondary:hover {
+  background-color: #f8fafc;
+  border-color: #64748b;
+}
+
+.modal-btn-primary {
+  padding: 8px 18px;
+  border-radius: 6px;
+  background-color: #4f46e5;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.modal-btn-primary:hover {
+  background-color: #4338ca;
+}
+
+/* Custom Priority Select in Modal */
+.modal-select-wrapper {
+  position: relative;
+}
+
+.modal-select-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  text-align: left;
+  background-color: var(--tone-bg, var(--priority-bg, #fafbfc));
+}
+
+.modal-select-trigger:focus {
+  background-color: var(--tone-bg, var(--priority-bg, #ffffff));
+}
+
+.modal-select-chevron {
+  width: 15px;
+  height: 15px;
+  color: #64748b;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.modal-select-chevron.open {
+  transform: rotate(180deg);
+}
+
+.modal-select-menu {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 4px);
+  background: #ffffff;
+  border: 1.5px solid #94a3b8;
+  border-radius: 8px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  padding: 6px 0;
+  z-index: 20;
+}
+
+.modal-select-option {
+  width: 100%;
+  padding: 8px 12px;
+  border: 0;
+  background: transparent;
+  font-size: 13.5px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.modal-select-option:hover,
+.modal-select-option.active {
+  background-color: var(--tone-bg, var(--priority-bg));
+}
+
+.modal-select-option.active {
+  font-weight: 600;
+}
+
+/* Status Option Colors */
+.status-tone-open {
+  --tone-color: #0284c7;
+  --tone-bg: #e0f2fe;
+}
+
+.status-tone-inprogress {
+  --tone-color: #9333ea;
+  --tone-bg: #f3e8ff;
+}
+
+.status-tone-resolved {
+  --tone-color: #16a34a;
+  --tone-bg: #dcfce7;
+}
+
+.status-tone-onhold {
+  --tone-color: #d97706;
+  --tone-bg: #fef3c7;
+}
+
+.status-tone-overdue {
+  --tone-color: #dc2626;
+  --tone-bg: #fee2e2;
+}
+
+.status-tone-closed {
+  --tone-color: #64748b;
+  --tone-bg: #f1f5f9;
+}
+
+@media (max-width: 600px) {
+  .modal-overlay {
+    align-items: flex-end;
+    padding: 8px;
+  }
+
+  .modal-content {
+    max-height: calc(100dvh - 16px);
+    border-radius: 14px 14px 8px 8px;
+  }
+
+  .modal-header,
+  .modal-body,
+  .modal-footer {
+    padding-right: 16px;
+    padding-left: 16px;
+  }
+
+  .modal-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .modal-footer {
+    position: sticky;
+    bottom: 0;
+  }
+}

@@ -1,0 +1,272 @@
+/* Table Styles */
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.ticket-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: left;
+}
+
+.ticket-table th {
+  background-color: #f8fafc;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: capitalize;
+  padding: 14px 20px;
+  border-bottom: 1px solid #e2e8f0;
+  white-space: nowrap;
+}
+
+.ticket-table td {
+  padding: 16px 20px;
+  font-size: 14px;
+  color: #334155;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+
+.ticket-table tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.ticket-row-wave {
+  animation: row-wave-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.ticket-row-deleting {
+  animation: row-slide-out-left 0.45s cubic-bezier(0.4, 0, 0.2, 1) 0.5s forwards;
+  pointer-events: none;
+}
+
+@keyframes row-slide-out-left {
+  0% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes row-wave-in {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  55% {
+    opacity: 1;
+    transform: translateY(-4px) scale(1.005);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.ticket-table tbody tr:hover {
+  background-color: #f8fafc;
+}
+
+.col-num {
+  color: #94a3b8;
+  width: 50px;
+  font-weight: 500;
+}
+
+.col-id {
+  font-weight: 600;
+  color: #1e293b;
+  letter-spacing: -0.2px;
+}
+
+.col-subject {
+  font-weight: 500;
+  color: #0f172a;
+}
+
+.col-employee {
+  color: #475569;
+}
+
+.col-date {
+  color: #475569;
+  white-space: nowrap;
+}
+
+.col-category {
+  color: #64748b;
+}
+
+.col-assigned {
+  color: #475569;
+}
+
+.col-actions {
+  text-align: center;
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.action-icon-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  width: 30px;
+  height: 30px;
+  padding: 4px;
+  color: #64748b;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.action-icon-btn:hover {
+  color: #4f46e5;
+  background-color: #eef2ff;
+}
+
+.action-icon-btn:disabled {
+  color: #cbd5e1;
+  cursor: not-allowed;
+}
+
+.action-delete-btn:hover,
+.action-delete-btn.deleting {
+  color: #dc2626;
+  background-color: #fef2f2;
+}
+
+.action-icon-btn svg {
+  width: 17px;
+  height: 17px;
+  min-width: 17px;
+  min-height: 17px;
+  max-width: none;
+  flex-shrink: 0;
+  display: block;
+}
+
+.action-delete-btn svg {
+  overflow: visible;
+}
+
+.trash-lid {
+  transform-origin: 5px 6px;
+}
+
+.action-delete-btn.deleting .trash-lid {
+  animation: trash-lid-open-close 0.5s ease-in-out forwards;
+}
+
+@keyframes trash-lid-open-close {
+  0% {
+    transform: rotate(0deg) translateY(0);
+  }
+  35% {
+    transform: rotate(-38deg) translateY(-1px);
+  }
+  65% {
+    transform: rotate(-38deg) translateY(-1px);
+  }
+  100% {
+    transform: rotate(0deg) translateY(0);
+  }
+}
+
+/* Empty State */
+.empty-table-state {
+  text-align: center;
+  padding: 48px 20px;
+  color: #64748b;
+}
+
+.empty-table-state p {
+  margin: 8px 0 16px;
+  font-size: 15px;
+}
+
+.reset-filter-btn {
+  padding: 8px 18px;
+  border-radius: 6px;
+  background-color: #4f46e5;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.reset-filter-btn:hover {
+  background-color: #4338ca;
+}
+
+.ticket-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 18px;
+  border-top: 1px solid #e2e8f0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.ticket-pagination > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ticket-pagination button {
+  min-height: 34px;
+  padding: 6px 11px;
+  border: 1px solid #d7dced;
+  border-radius: 7px;
+  background: #fff;
+  color: #34446f;
+  font: inherit;
+  cursor: pointer;
+}
+
+.ticket-pagination button:hover:not(:disabled) {
+  border-color: #8c79e9;
+  background: #f5f3ff;
+}
+
+.ticket-pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 520px) {
+  .ticket-table th,
+  .ticket-table td {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .action-buttons {
+    gap: 6px;
+  }
+
+  .ticket-pagination {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

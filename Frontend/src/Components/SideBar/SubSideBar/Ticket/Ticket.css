@@ -1,0 +1,96 @@
+/* Ticket Layout Styles */
+.ticket-dashboard-container {
+  width: 100%;
+  color: #1e293b;
+}
+
+/* Main Content Area */
+.ticket-main-content {
+  width: 100%;
+  min-width: 0;
+}
+
+.ticket-assigned-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.ticket-assigned-stats article {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #e8e5f2;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.ticket-assigned-stats span {
+  color: #77738f;
+  font-size: 11px;
+}
+
+.ticket-assigned-stats strong {
+  color: #21194d;
+  font-size: 20px;
+}
+
+@media (max-width: 900px) {
+  .ticket-assigned-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .ticket-assigned-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Card Container */
+.ticket-card {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05);
+  border: 1px solid #edf2f7;
+  overflow: visible;
+}
+
+/* Shared Priority Option Colors */
+.priority-tone-low {
+  --priority-color: #16a34a;
+  --priority-bg: #dcfce7;
+}
+
+.priority-tone-medium {
+  --priority-color: #ea580c;
+  --priority-bg: #ffedd5;
+}
+
+.priority-tone-high {
+  --priority-color: #e11d48;
+  --priority-bg: #fce7f3;
+}
+
+.priority-tone-critical {
+  --priority-color: #dc2626;
+  --priority-bg: #fee2e2;
+}
+
+.priority-option-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--tone-color, var(--priority-color));
+  font-weight: 500;
+}
+
+.priority-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background-color: var(--tone-color, var(--priority-color));
+  flex-shrink: 0;
+}

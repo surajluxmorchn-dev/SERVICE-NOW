@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="base" x1="120" y1="70" x2="1500" y2="950" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071b18"/>
+      <stop offset=".56" stop-color="#08231e"/>
+      <stop offset="1" stop-color="#06100e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(590 90 -120 500 1240 400)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0b9c71" stop-opacity=".29"/>
+      <stop offset="1" stop-color="#0b9c71" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="facet" x1="990" y1="70" x2="1450" y2="930" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#43d5a0" stop-opacity=".02"/>
+      <stop offset=".5" stop-color="#43d5a0" stop-opacity=".095"/>
+      <stop offset="1" stop-color="#43d5a0" stop-opacity=".01"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="700" y1="1000" x2="1500" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#54dba7" stop-opacity="0"/>
+      <stop offset=".52" stop-color="#8ceec0" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#54dba7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#base)" d="M0 0h1600v1000H0z"/>
+  <path fill="url(#glow)" d="M0 0h1600v1000H0z"/>
+  <path d="M910 0h690v1000h-470l142-395-508-80L910 0Z" fill="url(#facet)"/>
+  <path d="m1222 0 378 0v1000h-328l223-567-430-117L1222 0Z" fill="#35bd8e" fill-opacity=".035"/>
+  <path d="M844 1000 1181 0h153L997 1000H844Z" fill="url(#facet)" stroke="#78e8b6" stroke-opacity=".09"/>
+  <path d="m1095 1000 318-1000h103l-284 1000h-137Z" fill="url(#facet)" stroke="#78e8b6" stroke-opacity=".08"/>
+  <path d="m960 0 640 0M716 1000h884M1065 0 790 1000m514-1000-274 1000" stroke="url(#edge)" stroke-width="2"/>
+  <path d="m1170 246 178-58 150 102-178 59-150-103Z" fill="#64dda9" fill-opacity=".035" stroke="#8ceec0" stroke-opacity=".12"/>
+  <path d="m1288 727 168-55 144 98-169 55-143-98Z" fill="#64dda9" fill-opacity=".025" stroke="#8ceec0" stroke-opacity=".09"/>
+</svg>

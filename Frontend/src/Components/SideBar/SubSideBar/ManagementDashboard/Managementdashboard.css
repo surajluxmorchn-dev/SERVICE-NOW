@@ -1,0 +1,457 @@
+
+.management-stat {
+  position: relative;
+  display: flex;
+  min-height: 104px;
+  align-items: flex-start;
+  padding: 14px;
+  transition: box-shadow 220ms ease, border-color 220ms ease;
+}
+
+.management-dashboard-feedback {
+  margin: 0 0 12px;
+  color: #615a70;
+  font-size: 12px;
+}
+
+.management-dashboard-feedback.is-error {
+  color: #b42318;
+}
+
+.management-stat .stat-icon {
+  position: absolute;
+  top: 14px;
+  left: 12px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+}
+
+.management-stat-copy {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  min-width: 0;
+  padding-left: 58px;
+}
+
+.management-stat-copy h3 {
+  margin: 0 0 2px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.management-stat-copy strong {
+  display: block;
+  font-size: 23px;
+  line-height: 1.15;
+}
+
+.management-stat-copy small {
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin: 0;
+  padding: 2px 4px;
+  border-radius: 999px;
+  background: rgb(255 255 255 / 55%);
+  color: #07875d;
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.management-stat .stat-icon svg {
+  width: 25px;
+  height: 25px;
+  stroke-width: 2.2;
+}
+
+.management-stat .stat-chart {
+  color: currentColor;
+}
+
+.management-stat.purple .stat-icon { background: #e8dcff; color: #7138ed; }
+.management-stat.green .stat-icon { background: #d4f5e6; color: #0c9b6b; }
+.management-stat.orange .stat-icon { background: #ffebd4; color: #df7917; }
+.management-stat.blue .stat-icon { background: #dcecff; color: #287bd0; }
+.management-stat.blue .management-stat-copy small { color: #d83a4b; }
+
+.management-dashboard .management-stat.purple {
+  background: linear-gradient(135deg, #f4edff, #e5d5ff 58%, #d8c3ff);
+  border-color: #d0bbf5;
+}
+
+.management-dashboard .management-stat.green {
+  background: linear-gradient(135deg, #e8faf3, #cff3e4 58%, #beeedb);
+  border-color: #b1e4ce;
+}
+
+.management-dashboard .management-stat.orange {
+  background: linear-gradient(135deg, #fff5e8, #ffe6c6 58%, #ffdaad);
+  border-color: #efd2ad;
+}
+
+.management-dashboard .management-stat.blue {
+  background: linear-gradient(135deg, #edf6ff, #d8eaff 58%, #c6e0ff);
+  border-color: #c1d9f3;
+}
+
+.management-dashboard .management-stat.purple h3,
+.management-dashboard .management-stat.purple strong { color: #402777; }
+.management-dashboard .management-stat.green h3,
+.management-dashboard .management-stat.green strong { color: #15563e; }
+.management-dashboard .management-stat.orange h3,
+.management-dashboard .management-stat.orange strong { color: #75420e; }
+.management-dashboard .management-stat.blue h3,
+.management-dashboard .management-stat.blue strong { color: #164b80; }
+
+.management-stat:hover {
+  box-shadow: 0 12px 24px rgb(34 24 83 / 10%);
+}
+
+.management-dashboard .stat-grid .management-stat:hover {
+  transform: none;
+}
+
+.management-stat:nth-child(2) { --stat-chart-delay: 260ms; }
+.management-stat:nth-child(3) { --stat-chart-delay: 400ms; }
+.management-stat:nth-child(4) { --stat-chart-delay: 540ms; }
+
+.management-charts {
+  grid-template-columns: 1.2fr 1fr;
+}
+
+.trend-legend {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 12px;
+  color: #645b8c;
+}
+
+.team-performance {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.team-chart {
+  width: 55%;
+  position: relative;
+}
+
+.team-chart > strong {
+  position: absolute;
+  top: 42%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  font-size: 27px;
+}
+
+.team-chart > strong small {
+  display: block;
+  font-size: 11px;
+  font-weight: 400;
+  margin-top: 4px;
+}
+
+.agent-counts {
+  flex: 1;
+  border-left: 1px solid #eeeafa;
+  padding-left: 15px;
+}
+
+.agent-counts p {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 17px 0;
+}
+
+.agent-counts svg {
+  color: #7138ed;
+}
+
+.agent-counts span {
+  display: flex;
+  flex-direction: column;
+  font-size: 11px;
+  color: #77738f;
+}
+
+.agent-counts strong {
+  color: #171746;
+  font-size: 20px;
+}
+
+.management-bottom {
+  grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.65fr);
+  margin-top: 20px;
+}
+
+.management-activity-panel {
+  min-width: 0;
+}
+
+.management-activity-error {
+  margin: 0 0 8px;
+  color: #b42318;
+  font-size: 12px;
+}
+
+.management-panel-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 0;
+  border: 0;
+  background: transparent;
+  color: #514a72;
+  font: inherit;
+  font-size: 12px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 150ms ease;
+}
+
+.management-panel-link svg {
+  transition: transform 150ms ease;
+}
+
+.management-panel-link:hover,
+.management-panel-link:focus-visible {
+  color: #7138ed;
+}
+
+.management-panel-link:hover svg {
+  transform: translateX(3px);
+}
+
+.management-detail-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 110;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  background: rgb(18 15 43 / 58%);
+  backdrop-filter: blur(4px);
+  animation: management-detail-fade-in 160ms ease both;
+}
+
+.management-detail-modal {
+  width: min(860px, 100%);
+  max-height: min(86vh, 760px);
+  overflow: auto;
+  padding: 24px;
+  border: 1px solid #e8e3f5;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 24px 70px rgb(20 15 48 / 25%);
+  animation: management-detail-rise-in 200ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.management-detail-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.management-detail-heading span {
+  color: #7138ed;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.management-detail-heading h2 {
+  margin: 6px 0 0;
+  color: #21194d;
+  font-size: 20px;
+}
+
+.management-detail-heading > button {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  place-items: center;
+  border: 1px solid #e8e3f5;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #514a72;
+}
+
+.management-report-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.management-report-stats article,
+.management-team-detail-grid article {
+  display: grid;
+  justify-items: start;
+  gap: 7px;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #eeeafa;
+  border-radius: 12px;
+  background: #faf9ff;
+}
+
+.management-report-stats article {
+  grid-template-columns: 10px 1fr;
+  align-items: center;
+}
+
+.management-report-stats article > span {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.management-report-stats strong {
+  color: #21194d;
+  font-size: 19px;
+}
+
+.management-report-stats small {
+  grid-column: 2;
+  color: #77738f;
+  font-size: 11px;
+}
+
+.management-detail-chart {
+  width: 100%;
+  min-height: 280px;
+}
+
+.management-team-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.management-team-detail-grid article {
+  color: #7138ed;
+}
+
+.management-team-detail-grid strong {
+  color: #21194d;
+  font-size: 23px;
+}
+
+.management-team-detail-grid span {
+  color: #77738f;
+  font-size: 12px;
+}
+
+.management-detail-table {
+  max-height: 58vh;
+}
+
+.management-dashboard .stat-grid .stat-card {
+  animation: management-dashboard-item-enter 620ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.management-dashboard .stat-grid .stat-card:nth-child(2) { animation-delay: 60ms; }
+.management-dashboard .stat-grid .stat-card:nth-child(3) { animation-delay: 120ms; }
+.management-dashboard .stat-grid .stat-card:nth-child(4) { animation-delay: 180ms; }
+
+.management-dashboard .dashboard-panel {
+  animation: management-dashboard-item-enter 620ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.management-charts .dashboard-panel:nth-child(2) { animation-delay: 100ms; }
+.management-bottom .dashboard-panel:nth-child(2) { animation-delay: 160ms; }
+
+@keyframes management-dashboard-item-enter {
+  from {
+    opacity: 0;
+    translate: 0 14px;
+    scale: 0.985;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+    scale: 1;
+  }
+}
+
+@keyframes management-detail-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes management-detail-rise-in {
+  from { opacity: 0; transform: translateY(8px) scale(0.99); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@media (max-width: 900px) {
+  .management-charts,
+  .management-bottom {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .team-performance {
+    flex-direction: column;
+  }
+
+  .team-chart {
+    width: 100%;
+  }
+
+  .agent-counts {
+    width: 100%;
+    border-left: none;
+    border-top: 1px solid #eeeafa;
+    padding: 10px 0 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .management-stat {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .management-stat .stat-icon {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+  }
+
+  .trend-legend {
+    flex-wrap: wrap;
+    gap: 8px 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .management-detail-modal {
+    padding: 18px;
+  }
+
+  .management-team-detail-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .management-report-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .management-detail-chart {
+    min-height: 220px;
+  }
+}

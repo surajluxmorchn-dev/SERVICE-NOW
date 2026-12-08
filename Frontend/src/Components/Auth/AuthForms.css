@@ -1,0 +1,8 @@
+.auth-form a:focus-visible {
+  outline: 3px solid rgb(113 97 211 / 32%);
+  outline-offset: 3px;
+}
+
+.auth-form-footer .auth-link {
+  margin-left: 3px;
+}

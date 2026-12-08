@@ -1,0 +1,198 @@
+.date-range-filter {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  min-width: 190px;
+  min-height: 46px;
+  align-items: center;
+  gap: 9px;
+  padding: 0 12px;
+  border: 1px solid #e3d7ff;
+  border-radius: 14px;
+  background: linear-gradient(145deg, #ffffff 12%, #f8f4ff 100%);
+  color: #6042b3;
+  box-shadow: 0 5px 16px rgb(75 47 157 / 9%), inset 0 1px rgb(255 255 255 / 90%);
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+.date-range-filter:hover {
+  transform: translateY(-1px);
+  border-color: #bba4ff;
+  box-shadow: 0 8px 20px rgb(75 47 157 / 14%), 0 0 0 3px rgb(127 88 230 / 8%);
+}
+
+.date-range-filter:focus-within,
+.date-range-filter-open {
+  border-color: #9c7bea;
+  box-shadow: 0 0 0 3px rgb(113 56 237 / 13%), 0 9px 22px rgb(75 47 157 / 13%);
+}
+
+.date-range-filter-open {
+  z-index: 40;
+}
+
+.date-range-filter > svg:first-child {
+  flex: 0 0 auto;
+  color: #7138ed;
+  filter: drop-shadow(0 2px 5px rgb(113 56 237 / 24%));
+}
+
+.date-range-trigger {
+  display: flex;
+  flex: 1 1 auto;
+  width: auto;
+  min-width: 0;
+  min-height: 44px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #342365;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  text-align: left;
+  cursor: pointer;
+}
+
+.date-range-trigger:focus-visible {
+  outline: none;
+}
+
+.date-range-chevron {
+  flex: 0 0 auto;
+  color: #7956cf;
+  transition: transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.date-range-filter-open .date-range-chevron {
+  transform: rotate(180deg);
+}
+
+.date-range-menu {
+  position: absolute;
+  top: calc(100% + 9px);
+  right: 0;
+  z-index: 1;
+  width: 236px;
+  overflow: hidden;
+  padding: 9px;
+  border: 1px solid rgb(187 164 255 / 55%);
+  border-radius: 16px;
+  background:
+    radial-gradient(ellipse at 100% 0%, rgb(140 100 255 / 22%), transparent 48%),
+    linear-gradient(145deg, rgb(34 24 72 / 97%), rgb(47 31 94 / 97%));
+  box-shadow:
+    0 18px 40px rgb(29 17 70 / 28%),
+    0 0 24px rgb(113 56 237 / 17%),
+    inset 0 1px rgb(255 255 255 / 12%);
+  backdrop-filter: blur(18px);
+  animation: date-range-menu-enter 180ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
+}
+
+.date-range-menu-heading {
+  display: block;
+  padding: 5px 9px 8px;
+  color: #b9a8eb;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.date-range-option {
+  display: flex;
+  width: 100%;
+  min-height: 42px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 10px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  background: transparent;
+  color: #eee8ff;
+  font: inherit;
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    transform 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.date-range-option:hover,
+.date-range-option.active:not(.selected) {
+  transform: translateX(2px);
+  border-color: rgb(188 164 255 / 24%);
+  background: rgb(255 255 255 / 8%);
+  color: #ffffff;
+}
+
+.date-range-option.selected {
+  border-color: rgb(195 176 255 / 45%);
+  background: linear-gradient(105deg, #7144d2, #895bea);
+  box-shadow: 0 5px 14px rgb(12 7 39 / 22%), inset 0 1px rgb(255 255 255 / 18%);
+  color: #ffffff;
+}
+
+.date-range-option-end {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #d3c5ff;
+}
+
+.date-range-option-end small {
+  font-size: 10px;
+  font-weight: 600;
+  opacity: 0.8;
+}
+
+.date-range-option.selected .date-range-option-end {
+  color: #ffffff;
+}
+
+@keyframes date-range-menu-enter {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 600px) {
+  .date-range-filter {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .date-range-menu {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .date-range-filter,
+  .date-range-trigger,
+  .date-range-chevron,
+  .date-range-option {
+    transition: none;
+  }
+
+  .date-range-menu {
+    animation: none;
+  }
+}

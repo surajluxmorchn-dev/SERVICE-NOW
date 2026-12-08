@@ -1,0 +1,1 @@
+"""Role-specific sidebar endpoints."""

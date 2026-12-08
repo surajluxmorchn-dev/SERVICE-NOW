@@ -1,0 +1,63 @@
+/* Badges */
+.badge {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: 14px;
+  font-size: 12px;
+  font-weight: 500;
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* Priority Badges */
+.badge-priority-critical {
+  background-color: #fee2e2;
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.badge-priority-high {
+  background-color: #fce7f3;
+  color: #e11d48;
+}
+
+.badge-priority-medium {
+  background-color: #ffedd5;
+  color: #ea580c;
+}
+
+.badge-priority-low {
+  background-color: #dcfce7;
+  color: #16a34a;
+}
+
+/* Status Badges */
+.badge-status-open {
+  background-color: #e0f2fe;
+  color: #0284c7;
+}
+
+.badge-status-inprogress {
+  background-color: #f3e8ff;
+  color: #9333ea;
+}
+
+.badge-status-resolved {
+  background-color: #dcfce7;
+  color: #16a34a;
+}
+
+.badge-status-onhold {
+  background-color: #fef3c7;
+  color: #d97706;
+}
+
+.badge-status-overdue {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.badge-status-closed {
+  background-color: #f1f5f9;
+  color: #64748b;
+}

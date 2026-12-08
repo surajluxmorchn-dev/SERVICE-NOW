@@ -1,0 +1,840 @@
+{
+  "tickets": [
+    {
+      "ticketId": "TKT-1034",
+      "subject": "Login issue on portal",
+      "owner": "John Doe",
+      "date": "2026-12-01",
+      "priority": "Critical",
+      "status": "Open",
+      "category": "Authentication",
+      "assignedTo": "Stuart",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1033",
+      "subject": "Dashboard not loading",
+      "owner": "Priya Sharma",
+      "date": "2026-11-30",
+      "priority": "Medium",
+      "status": "In Progress",
+      "category": "UI/UX",
+      "assignedTo": "Rahul",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1032",
+      "subject": "Report export fails",
+      "owner": "Kumar S",
+      "date": "2026-11-28",
+      "priority": "Low",
+      "status": "Resolved",
+      "category": "Reports",
+      "assignedTo": "David",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1031",
+      "subject": "Need new feature",
+      "owner": "Aravind R",
+      "date": "2026-11-26",
+      "priority": "Medium",
+      "status": "Open",
+      "category": "Feature Request",
+      "assignedTo": "Stuart",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1030",
+      "subject": "System error",
+      "owner": "Meena K",
+      "date": "2026-11-23",
+      "priority": "High",
+      "status": "Resolved",
+      "category": "Bug",
+      "assignedTo": "Rahul",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1029",
+      "subject": "Payment gateway timeout",
+      "owner": "Suresh Raina",
+      "date": "2026-11-20",
+      "priority": "High",
+      "status": "Open",
+      "category": "Payment",
+      "assignedTo": "David",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1028",
+      "subject": "Profile picture upload error",
+      "owner": "Anita Roy",
+      "date": "2026-11-18",
+      "priority": "Medium",
+      "status": "On Hold",
+      "category": "UI/UX",
+      "assignedTo": "Stuart",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1027",
+      "subject": "API response delayed",
+      "owner": "Vikram Seth",
+      "date": "2026-11-14",
+      "priority": "High",
+      "status": "Overdue",
+      "category": "Backend",
+      "assignedTo": "Rahul",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1026",
+      "subject": "Typography alignment issue",
+      "owner": "Kavitha M",
+      "date": "2026-11-08",
+      "priority": "Low",
+      "status": "Open",
+      "category": "UI/UX",
+      "assignedTo": "Unassigned",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1025",
+      "subject": "Password reset email not received",
+      "owner": "Ramesh Kumar",
+      "date": "2026-10-25",
+      "priority": "Medium",
+      "status": "Closed",
+      "category": "Authentication",
+      "assignedTo": "David",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1058",
+      "subject": "Laptop battery no longer holds charge",
+      "owner": "Ananya Rao",
+      "date": "2026-11-26",
+      "priority": "High",
+      "status": "Pending",
+      "category": "Hardware",
+      "assignedTo": "Stuart",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1057",
+      "subject": "Payroll application crashes during approval",
+      "owner": "Miguel Santos",
+      "date": "2026-11-26",
+      "priority": "Critical",
+      "status": "On Hold",
+      "category": "Software & Applications",
+      "assignedTo": "Rahul",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1056",
+      "subject": "Intermittent Wi-Fi drops in conference rooms",
+      "owner": "Nina Patel",
+      "date": "2026-11-26",
+      "priority": "Medium",
+      "status": "Overdue",
+      "category": "Network & Connectivity",
+      "assignedTo": "David",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1055",
+      "subject": "MFA enrollment blocks account sign-in",
+      "owner": "Oliver Chen",
+      "date": "2026-11-26",
+      "priority": "High",
+      "status": "In Progress",
+      "category": "Accounts & Access",
+      "assignedTo": "Stuart",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1054",
+      "subject": "Report suspicious email and verify mailbox",
+      "owner": "Fatima Ali",
+      "date": "2026-11-26",
+      "priority": "Critical",
+      "status": "Open",
+      "category": "Cybersecurity",
+      "assignedTo": "Rahul",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1053",
+      "subject": "Provision laptop and accounts for new starter",
+      "owner": "Grace Wilson",
+      "date": "2026-11-26",
+      "priority": "Medium",
+      "status": "Pending",
+      "category": "Onboarding & Offboarding",
+      "assignedTo": "David",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1052",
+      "subject": "Request guidance for secure file sharing",
+      "owner": "Ethan Brooks",
+      "date": "2026-11-26",
+      "priority": "Low",
+      "status": "Resolved",
+      "category": "IT Training & Guidance",
+      "assignedTo": "Stuart",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1051",
+      "subject": "Purchase ergonomic keyboard for analyst",
+      "owner": "Sofia Martin",
+      "date": "2026-11-26",
+      "priority": "Medium",
+      "status": "Closed",
+      "category": "IT Procurement",
+      "assignedTo": "Rahul",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1050",
+      "subject": "Clarify approved cloud storage policy",
+      "owner": "Liam O'Connor",
+      "date": "2026-11-26",
+      "priority": "High",
+      "status": "On Hold",
+      "category": "IT Policy & Compliance",
+      "assignedTo": "David",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1049",
+      "subject": "Arrange collection of returned monitor",
+      "owner": "Chloe Kim",
+      "date": "2026-11-26",
+      "priority": "Low",
+      "status": "Overdue",
+      "category": "Asset Coordination",
+      "assignedTo": "Stuart",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1048",
+      "subject": "Login issue on portal",
+      "owner": "John Doe",
+      "date": "2026-11-26",
+      "priority": "High",
+      "status": "Open",
+      "category": "Software",
+      "assignedTo": "Unassigned",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1047",
+      "subject": "Dashboard not loading",
+      "owner": "Priya Sharma",
+      "date": "2026-11-26",
+      "priority": "Medium",
+      "status": "In Progress",
+      "category": "Software",
+      "assignedTo": "Unassigned",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1046",
+      "subject": "Report export fails",
+      "owner": "Kumar S",
+      "date": "2026-11-25",
+      "priority": "Low",
+      "status": "Resolved",
+      "category": "Report",
+      "assignedTo": "Unassigned",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1045",
+      "subject": "Need new feature",
+      "owner": "Aravind R",
+      "date": "2026-11-25",
+      "priority": "Medium",
+      "status": "Open",
+      "category": "Feature",
+      "assignedTo": "Unassigned",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    },
+    {
+      "ticketId": "TKT-1044",
+      "subject": "System error",
+      "owner": "Meena K",
+      "date": "2026-11-25",
+      "priority": "High",
+      "status": "Resolved",
+      "category": "Technical",
+      "assignedTo": "Unassigned",
+      "description": "",
+      "impact": "One person",
+      "affectedService": "",
+      "contactMethod": "Email"
+    }
+  ],
+  "articles": [
+    {
+      "slug": "reset-your-password",
+      "title": "Reset your password and recover account access",
+      "summary": "Recover access safely when you forget your password or get locked out.",
+      "category": "Accounts & Access",
+      "author": "IT Service Desk",
+      "updatedAt": "2026-11-26",
+      "readTime": 4,
+      "tags": [
+        "password",
+        "account",
+        "sign in"
+      ],
+      "prerequisites": [],
+      "content": [
+        "Open the organization sign-in page and select Forgot password.",
+        "Verify your identity using your registered recovery method.",
+        "Choose a new, unique password and sign in again.",
+        "If verification fails or the account is locked, submit an Accounts & Access ticket."
+      ],
+      "views": 0
+    },
+    {
+      "slug": "troubleshoot-office-wi-fi",
+      "title": "Troubleshoot office Wi-Fi connection issues",
+      "summary": "Try these checks when your device cannot connect or keeps disconnecting.",
+      "category": "Network & Connectivity",
+      "author": "Network Support",
+      "updatedAt": "2026-11-22",
+      "readTime": 6,
+      "tags": [
+        "Wi-Fi",
+        "network",
+        "connection"
+      ],
+      "prerequisites": [],
+      "content": [
+        "Confirm Wi-Fi is enabled and airplane mode is off.",
+        "Reconnect to the approved office network and re-enter your current credentials.",
+        "Move closer to an access point and check whether other devices are affected.",
+        "If the issue continues, report your location, device name, and the time it started."
+      ],
+      "views": 0
+    },
+    {
+      "slug": "request-a-work-device",
+      "title": "Request or replace a work device",
+      "summary": "Find out what information to include when requesting a laptop or accessory.",
+      "category": "Hardware",
+      "author": "IT Service Desk",
+      "updatedAt": "2026-11-18",
+      "readTime": 3,
+      "tags": [
+        "laptop",
+        "equipment",
+        "request"
+      ],
+      "prerequisites": [],
+      "content": [
+        "Open a Hardware request and select the device or accessory you need.",
+        "Include your department, work location, manager, and business need.",
+        "For a replacement, describe the current device and the problem you are experiencing.",
+        "Keep your existing equipment until the replacement and return instructions are confirmed."
+      ],
+      "views": 0
+    },
+    {
+      "slug": "report-suspicious-email",
+      "title": "Report a suspicious email",
+      "summary": "Report unexpected messages without opening links or attachments.",
+      "category": "Cybersecurity",
+      "author": "Security Operations",
+      "updatedAt": "2026-11-15",
+      "readTime": 3,
+      "tags": [
+        "phishing",
+        "email",
+        "security"
+      ],
+      "prerequisites": [],
+      "content": [
+        "Do not click links, open attachments, or reply to a suspicious message.",
+        "Use the organization’s Report Phishing action if it is available.",
+        "If you already interacted with the message, contact Security Operations promptly.",
+        "Do not forward suspicious content to other people."
+      ],
+      "views": 0
+    },
+    {
+      "slug": "share-files-securely",
+      "title": "Share work files securely",
+      "summary": "Choose an approved storage location and review access before sharing.",
+      "category": "IT Policy & Compliance",
+      "author": "Security Operations",
+      "updatedAt": "2026-11-12",
+      "readTime": 4,
+      "tags": [
+        "file sharing",
+        "privacy",
+        "policy"
+      ],
+      "prerequisites": [],
+      "content": [
+        "Store work files in an organization-approved location.",
+        "Share with named colleagues or groups who need access to do their work.",
+        "Check the recipient list and permission level before sending a link.",
+        "Do not place confidential work files in personal storage or public links."
+      ],
+      "views": 0
+    },
+    {
+      "slug": "track-a-support-ticket",
+      "title": "Open and track a support ticket",
+      "summary": "Create a useful support request and follow its status through resolution.",
+      "category": "IT Training & Guidance",
+      "author": "IT Service Desk",
+      "updatedAt": "2026-11-10",
+      "readTime": 4,
+      "tags": [
+        "ticket",
+        "support",
+        "request"
+      ],
+      "prerequisites": [],
+      "content": [
+        "Choose the category that best matches the service or device affected.",
+        "Describe what happened, what you expected, and any exact error message.",
+        "Include the impact, affected users, and the best way to contact you.",
+        "Use the ticket list to review updates and add relevant information to the request."
+      ],
+      "views": 0
+    },
+    {
+      "slug": "prepare-for-your-first-day",
+      "title": "Prepare IT access for a new starter",
+      "summary": "Coordinate equipment, accounts, and access before a new colleague starts.",
+      "category": "Onboarding & Offboarding",
+      "author": "People Technology",
+      "updatedAt": "2026-11-08",
+      "readTime": 5,
+      "tags": [
+        "onboarding",
+        "new starter",
+        "access"
+      ],
+      "prerequisites": [],
+      "content": [
+        "Submit the onboarding request as soon as the start date is confirmed.",
+        "Include the colleague’s role, department, location, manager, and start date.",
+        "List the standard applications, groups, and equipment required for the role.",
+        "Avoid sharing passwords; the new starter should complete their own sign-in setup."
+      ],
+      "views": 0
+    },
+    {
+      "slug": "request-an-it-purchase",
+      "title": "Request an IT equipment purchase",
+      "summary": "Provide the details needed to review a software or equipment purchase.",
+      "category": "IT Procurement",
+      "author": "IT Procurement",
+      "updatedAt": "2026-11-06",
+      "readTime": 4,
+      "tags": [
+        "procurement",
+        "purchase",
+        "approval"
+      ],
+      "prerequisites": [],
+      "content": [
+        "Submit the purchase request before placing an order.",
+        "Include the product, quantity, estimated cost, supplier, and business justification.",
+        "Attach a quote if one is available and identify the budget owner.",
+        "Wait for approval and purchasing instructions before committing to a supplier."
+      ],
+      "views": 0
+    },
+    {
+      "slug": "return-or-transfer-it-equipment",
+      "title": "Return or transfer IT equipment",
+      "summary": "Arrange a documented handover when equipment is returned or reassigned.",
+      "category": "Asset Coordination",
+      "author": "Asset Management",
+      "updatedAt": "2026-11-04",
+      "readTime": 3,
+      "tags": [
+        "asset",
+        "return",
+        "equipment"
+      ],
+      "prerequisites": [],
+      "content": [
+        "Submit an Asset Coordination request with the asset tag and current custodian.",
+        "State whether the equipment is being returned, relocated, or reassigned.",
+        "Follow the Service Desk’s instructions for packaging and handover.",
+        "Do not remove company data or dispose of equipment unless instructed."
+      ],
+      "views": 0
+    },
+    {
+      "slug": "clean-and-care-for-your-work-laptop",
+      "title": "Clean and care for your work laptop",
+      "summary": "Keep your work laptop clean and avoid damage during routine care.",
+      "category": "Hardware",
+      "author": "Endpoint Support",
+      "updatedAt": "2026-11-02",
+      "readTime": 4,
+      "tags": [
+        "laptop",
+        "cleaning",
+        "maintenance"
+      ],
+      "prerequisites": [
+        "Shut down the laptop and disconnect its charger and accessories.",
+        "Use a soft, lint-free cloth; do not spray liquid directly onto the device."
+      ],
+      "content": [
+        "Power the laptop off and place it on a clean, stable surface.",
+        "Wipe the screen and exterior gently with a dry microfiber cloth.",
+        "For stubborn marks, lightly dampen the cloth with a screen-safe cleaner approved by IT.",
+        "Let the device dry completely before reconnecting power.",
+        "If a key, port, or component is loose or damaged, stop cleaning and request Hardware support."
+      ],
+      "views": 0
+    },
+    {
+      "slug": "report-a-slow-or-unreliable-network",
+      "title": "Report a slow or unreliable network",
+      "summary": "Gather useful details so Network Support can investigate intermittent or slow access.",
+      "category": "Network & Connectivity",
+      "author": "Network Support",
+      "updatedAt": "2026-10-29",
+      "readTime": 4,
+      "tags": [
+        "slow network",
+        "Wi-Fi",
+        "connection"
+      ],
+      "prerequisites": [
+        "Note your location, device name, and the time the problem occurs.",
+        "Check whether the issue affects one application or several services."
+      ],
+      "content": [
+        "Confirm whether you are using office Wi-Fi or a wired connection.",
+        "Try the affected service again and note any delay or error without repeatedly retrying sensitive actions.",
+        "Check whether nearby colleagues or another approved device have the same issue.",
+        "Submit a Network & Connectivity request with the location, connection type, affected services, and approximate start time.",
+        "Avoid including passwords or confidential work data in the request."
+      ],
+      "views": 0
+    },
+    {
+      "slug": "request-access-to-a-shared-folder",
+      "title": "Request access to a shared folder",
+      "summary": "Ask for the right folder permissions with enough context for an owner to review.",
+      "category": "Accounts & Access",
+      "author": "IT Service Desk",
+      "updatedAt": "2026-10-27",
+      "readTime": 4,
+      "tags": [
+        "folder",
+        "permissions",
+        "access"
+      ],
+      "prerequisites": [
+        "Identify the folder or workspace and its owner, if known.",
+        "Know whether you need to view, edit, or manage its contents."
+      ],
+      "content": [
+        "Confirm that you are signed in with your work account and using the organization-approved storage location.",
+        "Ask the folder owner whether access can be granted directly through the approved sharing controls.",
+        "If a ticket is required, provide the folder name or approved link, your work account, and the access level needed.",
+        "Explain the business purpose and whether access is temporary or ongoing.",
+        "Wait for approval and test access using the work account; do not use someone else’s credentials."
+      ],
+      "views": 0
+    },
+    {
+      "slug": "secure-your-device-while-working-remotely",
+      "title": "Secure your device while working remotely",
+      "summary": "Use practical safeguards to protect company information outside the office.",
+      "category": "Cybersecurity",
+      "author": "Security Operations",
+      "updatedAt": "2026-10-25",
+      "readTime": 5,
+      "tags": [
+        "remote work",
+        "device security",
+        "privacy"
+      ],
+      "prerequisites": [
+        "Use an organization-managed device and approved security tools.",
+        "Contact Security Operations if the device appears lost, altered, or compromised."
+      ],
+      "content": [
+        "Install operating system and application updates through the managed update tools.",
+        "Lock the screen whenever you step away, even briefly.",
+        "Use only organization-approved network connections when accessing internal services remotely.",
+        "Keep devices and screens out of view in shared spaces, and do not leave equipment unattended in public.",
+        "Report unexpected sign-in prompts, missing devices, or suspected data exposure promptly."
+      ],
+      "views": 0
+    },
+    {
+      "slug": "prepare-it-access-for-a-departing-colleague",
+      "title": "Prepare IT access for a departing colleague",
+      "summary": "Coordinate account changes and equipment return through the approved offboarding process.",
+      "category": "Onboarding & Offboarding",
+      "author": "People Technology",
+      "updatedAt": "2026-10-23",
+      "readTime": 5,
+      "tags": [
+        "offboarding",
+        "account access",
+        "equipment"
+      ],
+      "prerequisites": [
+        "Only an authorized manager or People team member should submit an offboarding request.",
+        "Have the confirmed departure date and equipment handover contact ready."
+      ],
+      "content": [
+        "Submit the approved offboarding request as soon as the departure date is confirmed.",
+        "Include the colleague’s work account, department, manager, location, and final working date.",
+        "List the systems or shared resources that need an ownership handover.",
+        "Coordinate equipment return using the Asset Coordination process and record the asset details.",
+        "Do not disable access or collect personal credentials outside the approved process."
+      ],
+      "views": 0
+    },
+    {
+      "slug": "find-help-in-the-self-service-portal",
+      "title": "Find help in the self-service portal",
+      "summary": "Use portal search, categories, and ticket history to find the right support quickly.",
+      "category": "IT Training & Guidance",
+      "author": "IT Service Desk",
+      "updatedAt": "2026-10-21",
+      "readTime": 3,
+      "tags": [
+        "self-service",
+        "portal",
+        "ticket"
+      ],
+      "prerequisites": [
+        "Sign in with your work account.",
+        "Keep the relevant ticket number or service name handy, if available."
+      ],
+      "content": [
+        "Start with a short search phrase describing the service or problem.",
+        "Browse the matching category if the search returns several unrelated results.",
+        "Open a guide and follow its steps before submitting a request when appropriate.",
+        "Use your ticket list to review updates or add new information to an existing request.",
+        "If the issue is urgent or a security incident, use the organization’s designated escalation process."
+      ],
+      "views": 0
+    },
+    {
+      "slug": "report-a-lost-or-missing-device",
+      "title": "Report a lost or missing work device",
+      "summary": "Report missing company equipment quickly so the team can protect accounts and data.",
+      "category": "Asset Coordination",
+      "author": "Asset Management",
+      "updatedAt": "2026-10-17",
+      "readTime": 3,
+      "tags": [
+        "lost device",
+        "asset",
+        "security"
+      ],
+      "prerequisites": [
+        "Note the device type, asset tag or serial number if available, and when it was last seen.",
+        "Use a safe, approved contact channel; do not include passwords or recovery codes."
+      ],
+      "content": [
+        "Notify your manager and the Service Desk as soon as you realize the device is missing.",
+        "Provide the device type, asset tag, last known location, and approximate time it was last seen.",
+        "Follow Security Operations guidance if the device may contain sensitive information or be outside your control.",
+        "Do not attempt to track or access the device using unapproved tools.",
+        "Update the ticket if the device is recovered so the asset record can be corrected."
+      ],
+      "views": 0
+    },
+    {
+      "slug": "set-up-multi-factor-authentication",
+      "title": "Set up multi-factor authentication",
+      "summary": "Add a second verification step to help protect your work account.",
+      "category": "Accounts & Access",
+      "author": "IT Service Desk",
+      "updatedAt": "2026-12-04",
+      "readTime": 4,
+      "tags": [
+        "multi-factor",
+        "sign in",
+        "account security"
+      ],
+      "prerequisites": [
+        "Use an organization-approved authentication method.",
+        "Keep your work account and a registered device available."
+      ],
+      "content": [
+        "Open your organization’s account security settings while signed in with your work account.",
+        "Choose the multi-factor authentication option and follow the instructions for an approved method.",
+        "Complete the verification prompt to confirm that the method is registered.",
+        "Sign out and test a new sign-in using the additional verification step.",
+        "Never share verification codes. Contact the Service Desk if you lose access to every registered method."
+      ],
+      "views": 0
+    },
+    {
+      "slug": "install-approved-software",
+      "title": "Install approved software on a work device",
+      "summary": "Find and install software using the organization’s approved distribution tools.",
+      "category": "IT Training & Guidance",
+      "author": "Endpoint Support",
+      "updatedAt": "2026-12-04",
+      "readTime": 4,
+      "tags": [
+        "software",
+        "installation",
+        "work device"
+      ],
+      "prerequisites": [
+        "Use your organization-managed device and work account.",
+        "Check whether the software requires a license or manager approval."
+      ],
+      "content": [
+        "Open the company software portal or other installation tool provided by IT.",
+        "Search for the application and confirm that the listed publisher and version are expected.",
+        "Review any license or approval requirements before selecting Install.",
+        "Allow the installation to finish and restart the device if the approved tool requests it.",
+        "If the application is unavailable or installation fails, submit an IT request with the application name and error details."
+      ],
+      "views": 0
+    },
+    {
+      "slug": "troubleshoot-docking-station-display",
+      "title": "Troubleshoot a docking station display",
+      "summary": "Check common cable, display, and power issues when an external monitor is not detected.",
+      "category": "Hardware",
+      "author": "Endpoint Support",
+      "updatedAt": "2026-12-04",
+      "readTime": 4,
+      "tags": [
+        "docking station",
+        "monitor",
+        "display"
+      ],
+      "prerequisites": [
+        "Save your work before disconnecting display or power cables.",
+        "Use the cables and dock supplied or approved by your organization."
+      ],
+      "content": [
+        "Confirm that the monitor is powered on and set to the input used by the connected cable.",
+        "Check that the video cable is firmly connected to both the monitor and dock.",
+        "Disconnect and reconnect the dock to the work device, then wait for the display to be detected.",
+        "If available, test one approved cable or monitor at a time to identify which component is affected.",
+        "Contact Endpoint Support with the device and dock models, connection type, and checks already completed."
+      ],
+      "views": 0
+    },
+    {
+      "slug": "prepare-a-service-request",
+      "title": "Prepare a clear service request",
+      "summary": "Include the details a support team needs to understand and route your request.",
+      "category": "IT Training & Guidance",
+      "author": "IT Service Desk",
+      "updatedAt": "2026-12-04",
+      "readTime": 3,
+      "tags": [
+        "service request",
+        "support",
+        "ticket"
+      ],
+      "prerequisites": [
+        "Know which service, device, or work process is affected.",
+        "Do not include passwords, verification codes, or unnecessary confidential information."
+      ],
+      "content": [
+        "Choose the category that most closely matches the service or issue.",
+        "Describe what you need, the business reason, and when the request is needed.",
+        "Include relevant device names, error text, affected users, or steps already tried.",
+        "Attach only files that are appropriate to share through the service portal.",
+        "Submit the request and use its ticket number to follow updates or provide additional details."
+      ],
+      "views": 0
+    }
+  ]
+}
